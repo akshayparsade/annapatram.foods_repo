@@ -1,0 +1,19 @@
+{
+  "overview": "Annapatram is a home-style tiffin service site for Nagpur with a floating Dabbu chat assistant available on every page.",
+  "features": [
+    "Floating Ask Dabbu chat bubble on every page",
+    "Compact chat popover that opens in place",
+    "Dabbu assistant answers about the tiffin service",
+    "Stored conversations for signed-in visitors",
+    "Temporary chat for signed-out visitors",
+    "Full Meet Dabbu chat page"
+  ],
+  "category": "food-business-website",
+  "tags": [
+    "tiffin",
+    "food",
+    "chat-assistant",
+    "brand-site"
+  ],
+  "last_updated": "2026-12-11T10:18:29.060Z"
+}

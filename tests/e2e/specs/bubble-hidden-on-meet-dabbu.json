@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "bubble-hidden-on-meet-dabbu",
+    "kind": "interactive",
+    "goal": "Confirm the floating bubble is absent on the Meet Dabbu page while its full chat panel still works",
+    "requirementIndexes": [
+      5,
+      11
+    ],
+    "acceptanceCriteriaIndexes": [
+      2,
+      7
+    ],
+    "steps": [
+      "Open the Meet Dabbu page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Dabbu"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Ask Dabbu button"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "signed-in-popover-conversation",
+    "kind": "interactive",
+    "goal": "A signed-in visitor chats in the floating popover and finds the same conversation on the Meet Dabbu page",
+    "requirementIndexes": [
+      7,
+      10
+    ],
+    "acceptanceCriteriaIndexes": [
+      3
+    ],
+    "startPath": "/#/menu",
+    "steps": [
+      "Sign in",
+      "Press the Ask Dabbu button",
+      "Send a message asking about the tiffin menu",
+      "Open the Meet Dabbu page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Dabbu"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dabbu"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Dabbu"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Dabbu"
+      }
+    ]
+  }
+}

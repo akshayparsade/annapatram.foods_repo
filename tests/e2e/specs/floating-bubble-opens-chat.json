@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "floating-bubble-opens-chat",
+    "kind": "interactive",
+    "goal": "Open the floating Ask Dabbu bubble on the home page, chat as a signed-out visitor, close it and confirm the page is unchanged",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8
+    ],
+    "steps": [
+      "Press the Ask Dabbu button",
+      "Send a message asking about the tiffin menu",
+      "Close the Dabbu chat popover",
+      "Open the Our Menu page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Dabbu"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dabbu"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Ask Dabbu"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Menu"
+      }
+    ]
+  }
+}
